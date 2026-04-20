@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Dashboard | Rutuja Badak</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-server"></i>
+                <span>DevOps <span class="accent">Dashboard</span></span>
+            </div>
+            <div class="user-profile">
+                <a href="https://github.com/rutuja9028" target="_blank" class="github-link">
+                    <i class="fab fa-github"></i> rutuja9028
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>System <span class="accent">Overview</span></h1>
+            <p class="subtitle">Cloud-Native Monitoring & Status</p>
+        </header>
+
+        <div class="stats-grid">
+            <!-- App Status Card -->
+            <div class="card status-card" id="status-card">
+                <div class="card-icon">
+                    <i class="fas fa-signal"></i>
+                </div>
+                <div class="card-content">
+                    <h3>App Status</h3>
+                    <p id="app-status" class="status-loading">Loading...</p>
+                </div>
+                <div class="status-indicator" id="status-indicator"></div>
+            </div>
+
+            <!-- Hostname Card -->
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Hostname</h3>
+                    <p id="hostname">---</p>
+                </div>
+            </div>
+
+            <!-- Environment Card -->
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Environment</h3>
+                    <p id="environment">---</p>
+                </div>
+            </div>
+
+            <!-- Timestamp Card -->
+            <div class="card">
+                <div class="card-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Last Updated</h3>
+                    <p id="timestamp">---</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="info-section">
+            <div class="info-card">
+                <h2><i class="fas fa-info-circle"></i> Deployment Details</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="label">Architecture</span>
+                        <span class="value">Cloud-Native (Docker + K8s)</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Backend</span>
+                        <span class="value">Python Flask</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Frontend</span>
+                        <span class="value">Modern Vanilla JS</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Replica Count</span>
+                        <span class="value">2 (Configured in K8s)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Developed with <i class="fas fa-heart" style="color: #ff4d4d;"></i> by <a href="https://github.com/rutuja9028" target="_blank">Rutuja Badak</a></p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
